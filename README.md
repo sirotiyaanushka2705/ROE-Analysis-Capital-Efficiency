@@ -189,7 +189,7 @@ The dashboard is titled **“ITC Limited – ROE Analysis & Capital Efficiency D
 
 If you add the dashboard screenshot to the repository, save it as `assets/itc-roe-dashboard.png` so the preview below renders on GitHub.
 
-![ITC Limited ROE Analysis and Capital Efficiency Dashboard](assets/itc-roe-dashboard.png)
+![ITC Limited ROE Analysis and Capital Efficiency Dashboard](Dashboard.png)
 
 ### Filters and KPI Cards
 
